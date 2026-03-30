@@ -1,0 +1,1 @@
+https://bakey-api.codeit.kr/api/files/resource?root=static&seqId=14901&version=1&directory=/template/watchit/README.md
